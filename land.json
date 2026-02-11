@@ -1,0 +1,51 @@
+{
+  "users": [
+    {
+      "minecraftName": "ansh",
+      "minecraftEdition": "Java",
+      "wallet": 1000
+    },
+    {
+      "minecraftName": "billu_backchod",
+      "minecraftEdition": "Java",
+      "wallet": 1000
+    },
+    {
+      "minecraftName": "minecraft2613",
+      "minecraftEdition": "Java",
+      "wallet": 1000
+    },
+    {
+      "minecraftName": "Sir",
+      "minecraftEdition": "Java",
+      "wallet": 1000
+    },
+    {
+      "minecraftName": "itzwhite_7778",
+      "minecraftEdition": "Java",
+      "wallet": 1000
+    },
+    {
+      "minecraftName": "itzwhite_7778",
+      "minecraftEdition": "Bedrock",
+      "wallet": 1000
+    },
+    {
+      "minecraftName": ".itzwhite_7778",
+      "minecraftEdition": "Bedrock",
+      "wallet": 1000
+    },
+    {
+      "minecraftName": "ansh",
+      "minecraftEdition": "Bedrock",
+      "wallet": 1000
+    }
+  ],
+  "lands": [
+  ],
+  "govConfig": {
+    "gap": 10,
+    "landType": "Government"
+  },
+  "governmentBalance": 1023791.3
+}
